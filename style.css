@@ -1,0 +1,913 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+body {
+    overflow-x: hidden;
+}
+
+/* body {
+    max-width: 100%;
+} */
+
+.imga {
+    background-color: white;
+    background-image: url('https://e1.pxfuel.com/desktop-wallpaper/497/366/desktop-wallpaper-black-website-backgrounds-black-website-background.jpg');
+    background-size: cover;
+    height: auto;
+    background-position: center top;
+    padding-top: 18px;
+    padding-bottom: 20px;
+    border-radius: 20px;
+
+}
+
+.dg {
+    color: Lightblue;
+    background-image: linear-gradient(to right, orange, green, yellow, red, orange);
+    -webkit-background-clip: text;
+    background-color: transparent;
+    font-family: Bree serif;
+    font-size: 30px;
+    text-align: center;
+    border-color: ;
+    border-width: 4px;
+    border-radius: 10px;
+    width: 550px;
+}
+
+.jps {
+    border-radius: 20px;
+    height: 150px;
+}
+
+.rs {
+    font-size: 25px;
+    font-family: Bree serif;
+    background-image: linear-gradient(to right, orange, green, yellow, red, orange);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.name-1 {
+    font-size: 30px;
+    font-family: roboto;
+    font-weight: bold;
+}
+
+.name-2 {
+    font-size: 30px;
+    font-family: popins;
+    font-weight: bold;
+    background-image: linear-gradient(to right, orange, violet, skyblue, yellow, white, red, violet, orange);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.para {
+    font-family: popins;
+    background-color: black;
+    border-radius: 10px;
+    font-size: 20px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: orange;
+}
+
+.boter {
+    height: 49px;
+    width: 140px;
+    border-radius: 20px;
+    font-family: bree serif;
+    background-image: linear-gradient(to right, orange, green, yellow, red, orange);
+    border: 0px;
+}
+
+.boter-2 {
+    height: 49px;
+    width: 140px;
+    border-radius: 20px;
+    font-family: bree serif;
+    border: 0px;
+}
+
+.Bg-black {
+    background-color: black;
+    border-radius: 10px;
+}
+
+.vlss {
+    font-family: popins;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.dj {
+    width: 100%;
+}
+
+.tts {
+    background-color: white;
+    font-family: bree serif;
+    font-size: 2.5vw;
+    font-weight: bold;
+    border-top-left-radius: -80px;
+    border-top-right-radius: -80px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-width: 4px;
+    border-style: solid;
+    border-color: #25c2a8;
+    width: 70%;
+
+}
+
+.Skillz {
+    font-family: bree serif;
+    font-size: 80px;
+    font-weight: bold;
+    color: white;
+}
+
+.vd {
+    background-color: white;
+    border-radius: 10px;
+}
+
+.vdd {
+    height: 100px;
+}
+
+.h11 {
+    font-size: 15px;
+    font-family: popins;
+    font-weight: bold;
+    color: Black;
+}
+
+#hee204 {
+    background-image: linear-gradient(to right, pink, yellow, pink, orange, white);
+    border-radius: 20px;
+
+}
+
+.h22 {
+    background-color: white;
+    font-size: 20px;
+    font-family: popins;
+    font-weight: bold;
+    border-radius: 14px;
+    padding: 10px;
+}
+
+.h222 {
+    background-color: white;
+    font-size: 30px;
+    font-family: bree serif;
+    font-weight: bold;
+
+}
+
+.bg-00 {
+    background-color: #1a594e;
+    border-radius: 40px;
+}
+
+.br {
+    border-radius: 14px;
+    border-color: red;
+    border-style: solid;
+}
+
+.ptt {
+    height: 80px;
+}
+
+.ong {
+    font-size: 40px;
+    font-family: popins;
+    font-weight: bold;
+    color: black;
+    font-style: italic;
+}
+
+/* -- chran-1 --- */
+
+.pgg {
+    background-color: black;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.hichi {
+    font-family: roboto;
+    color: white;
+    font-weight: bold;
+
+}
+
+.bk {
+    background-image: url('https://res.cloudinary.com/therohandevloper/image/upload/v1751286515/headphone_z1xwrs.avif');
+    background-size: cover;
+    height: 380px;
+    width: auto;
+    padding-top: 120px;
+    border-color: white;
+    border-style: solid;
+    border-width: 4px;
+    border-radius: 14px;
+}
+
+.bk-h1 {
+    font-family: bree serif;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.bot {
+    font-family: roboto;
+    height: 45px;
+    width: 120px;
+    border-radius: 20px;
+    color: #ff9f00;
+    border-width: 2px;
+    border-style: solid;
+    border-color: yellow;
+
+}
+
+.bk-1 {
+    background-image: url('https://res.cloudinary.com/therohandevloper/image/upload/v1751287839/Screenshot_2025-06-30_181244_et8jyp.png');
+    background-size: cover;
+    height: 380px;
+    width: auto;
+    padding-top: 180px;
+    border-radius: 14px;
+    border-color: white;
+    border-style: solid;
+    border-width: 4px;
+}
+
+.ar {
+    color: #ff9f00;
+    font-weight: bold;
+}
+
+.boti {
+    font-family: roboto;
+    height: 45px;
+    width: 100px;
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+.pt {
+    font-family: roboto;
+}
+
+.ptr {
+    font-family: roboto;
+    font-size: 20px;
+}
+
+
+/* -- chran-2 --- */
+
+
+.h1 {
+    font-family: roboto;
+    color: #183b56;
+    font-weight: bold;
+}
+
+.p {
+    font-family: roboto;
+    color: #616c7c;
+    font-size: 22px;
+}
+
+.pic {
+    height: 200px;
+    border-radius: 20px;
+}
+
+.h2 {
+    font-family: popins;
+    color: #1f2933;
+    font-size: 28px;
+    margin-top: 25px;
+}
+
+.p2 {
+    font-family: roboto;
+    color: #7b8794;
+    font-size: 18px;
+}
+
+/* -- More Projects --- 2 */
+#dcm {
+    background-color: black;
+    border-radius: 16px;
+    border-color: silver;
+    border-style: solid;
+    border-width: 10px;
+}
+
+.dcm-1 {
+    font-family: popins;
+    font-style: italic;
+    font-size: 20px;
+    color: white;
+}
+
+/* -- chran-3 --- */
+
+.cb {
+    background-color: #B9ADCF;
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.cbs {
+    background-color: #42eb1c;
+    border-radius: 40px;
+}
+
+.cnn-2 {
+    background-color: black;
+    border-radius: 30px;
+    margin-top: 10px;
+
+}
+
+.headers {
+    width: 300px;
+    font-family: roboto;
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 505;
+    color: #ffffff;
+}
+
+.bot {
+    height: 50px;
+    width: 190px;
+    border-radius: 10px;
+    margin-left: 80px;
+    background-color: #ffffff;
+    color: orange;
+    border: 0px;
+}
+
+.parari {
+    color: #ffffff;
+}
+
+.headii {
+    color: #ffffff;
+    font-size: 24px;
+}
+
+/* -- chran-4 --- */
+
+.cccb {
+    padding: 1px;
+    border-color: white;
+    border-style: solid;
+    font-family: popins;
+    border-color: black;
+    border-style: solid;
+}
+
+.imgesss {
+    height: auto;
+    width: 500px;
+}
+
+.headier {
+    font-family: roboto;
+    width: 250px;
+    text-align: center;
+    color: white;
+    font-size: 30px;
+    padding: 10px;
+    font-weight: bold;
+
+
+}
+
+.paraer {
+    font-family: roboto;
+    color: white;
+    font-size: 17px;
+
+}
+
+.brif {
+    height: 52px;
+    width: 170px;
+    border-radius: 12px;
+    color: white;
+}
+
+.headi-22 {
+    font-family: popins;
+    text-align: center;
+    color: black;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.para-22 {
+    font-family: popins;
+    text-align: center;
+    font-size: 20px;
+    color: black;
+}
+
+.headi-33 {
+    color: black;
+    font-weight: bold;
+
+}
+
+.para-33 {
+    color: black;
+    font-size: 18px;
+}
+
+/* -- Navbar --- */
+
+.navier-1 {
+    border-radius: 10px;
+}
+
+.logoss {
+    height: 50px;
+    margin-bottom: -2px;
+}
+
+.karnav {
+    font-size: 22px;
+    font-family: bree serif;
+    font-weight: bold;
+    border-color: gold;
+    border-style: solid;
+
+}
+
+/* --working-projects--- */
+
+#working-projects {
+    background-image: url('https://as2.ftcdn.net/v2/jpg/05/04/44/65/1000_F_504446562_cOG2gjllQH5V26FJOYaNKk0iU6cdDljA.jpg');
+    background-size: cover;
+    height: auto;
+    border-radius: 40px;
+    border-color: gold;
+    border-style: solid;
+    border-width: 6px;
+
+}
+
+.vsd {
+    color: white;
+    font-size: 125px;
+}
+
+.vsd-2 {
+    margin-top: 25px;
+    font-family: fantasy;
+}
+
+/* --getintouch--- */
+
+#getintouch {
+    background-image: linear-gradient(to top, orange, violet, skyblue, yellow, white, red, violet, orange);
+    background-size: cover;
+
+}
+
+.mypro {
+    height: 180px;
+    border-radius: 114px;
+}
+
+.hechar {
+    font-family: bree serif;
+    font-weight: bold;
+    font-size: 40px;
+}
+
+.logoes {
+    font-size: 52px;
+}
+
+.hechar-1 {
+    font-family: popins;
+    font-weight: bold;
+    font-size: 25px;
+
+}
+
+.vhh {
+    font-family: bree serif;
+    background-color: #8e99ab;
+}
+
+.vms {
+    width: 70%;
+}
+
+/* -- chran-5 --- */
+
+
+.contss {
+    background-color: black;
+    height: auto;
+    border-radius: 20px;
+}
+
+.h100 {
+    font-family: roboto;
+    color: white;
+    font-weight: bold;
+    font-size: 56px;
+}
+
+.ctnes {
+    border-radius: 10px;
+}
+
+.h200 {
+    font-family: roboto;
+    color: #183b56;
+    font-weight: bold;
+    font-size: 38px;
+}
+
+.ctn-22 {
+    width: 176px;
+}
+
+.picy {
+    height: 152px;
+    width: 100%;
+    border-radius: 20px;
+}
+
+.p00 {
+    font-family: fantasy;
+    font-size: 20px;
+}
+
+.ac {
+    font-family: roboto;
+    color: #ff9f00;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.pic-3 {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.imgee {
+    height: 140px;
+    width: 111px;
+
+}
+
+.phtos {
+    height: 120px;
+    width: 100px;
+    border-radius: 18px;
+}
+
+
+/* Get In Tiuch In Animation */
+
+.contact-wrapper {
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    background-size: 400% 400%;
+    animation: bgGradientMove 10s ease infinite;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+@keyframes bgGradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.contact-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(16px);
+    padding: 35px;
+    border-radius: 25px;
+    width: 370px;
+    box-shadow: 0 0 15px #00ffe0aa, 0 0 25px #6200ff55 inset;
+    text-align: center;
+    animation: scaleIn 1.2s ease;
+    transition: all 0.3s ease-in-out;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 0 25px #0ff, 0 0 35px #f0f, 0 0 15px #00ffe0 inset;
+}
+
+@keyframes scaleIn {
+    0% {
+        transform: scale(0.95);
+        opacity: 0;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.contact-profile-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #00ffd5;
+    margin-bottom: 20px;
+    box-shadow: 0 0 20px #00ffd5, 0 0 10px #fff inset;
+    transition: transform 0.3s ease;
+}
+
+.contact-profile-img:hover {
+    transform: rotate(3deg) scale(1.05);
+}
+
+.contact-info {
+    margin: 14px 0;
+    font-size: 1.1rem;
+    color: #eaeaea;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 5px #fff2, 0 0 10px #0ff4;
+}
+
+.contact-info:hover {
+    color: #ffd700;
+    transform: scale(1.06);
+    text-shadow: 0 0 8px #ff0, 0 0 15px #f0f;
+}
+
+.contact-highlight {
+    color: #39f0ff;
+    font-weight: 700;
+    text-shadow: 0 0 5px #39f0ff55;
+}
+
+.contact-link {
+    color: #a0c4ff;
+    text-decoration: underline;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.contact-link:hover {
+    color: #fff;
+    text-shadow: 0 0 5px #fff, 0 0 10px #00fff7;
+}
+
+/* Pay-ment-Gateway */
+
+.dji-pay-btn-499 {
+    padding: 14px 28px;
+    font-size: 18px;
+    font-weight: bold;
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    text-decoration: none;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.dji-pay-btn-499:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255, 65, 108, 0.6);
+}
+
+
+
+
+/* Get-in-touch-Whatapp */
+
+
+
+.dji-whatsapp-thank-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 22px;
+    font-size: 18px;
+    background-color: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+.dji-whatsapp-thank-btn:hover {
+    background-color: #1ebe5d;
+    transform: scale(1.05);
+}
+
+/*  Get-in-touch-Whatapp 01 */
+
+#djiMainChatTrigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 24px;
+    font-size: 18px;
+    background-color: #25D366;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    margin-bottom: 30px;
+}
+
+#djiMainChatTrigger:hover {
+    background-color: #1ebe5d;
+    transform: scale(1.05);
+}
+
+.djiWappFlexContainer {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    max-width: 500px;
+    padding-top: 10px;
+}
+
+.djiWappOptionBtn {
+    padding: 12px 20px;
+    background-color: #128C7E;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    flex: 1 1 calc(50% - 15px);
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.djiWappOptionBtn:hover {
+    background-color: #0d6e63;
+    transform: scale(1.03);
+}
+
+/* Get-in-touch-Whatapp02 */
+
+#chatMainBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 24px;
+    font-size: 18px;
+    background-color: #25D366;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    margin-bottom: 30px;
+}
+
+#chatMainBtn:hover {
+    background-color: #1ebe5d;
+    transform: scale(1.05);
+}
+
+.dji-wapp-options {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    max-width: 500px;
+    padding-top: 10px;
+}
+
+.dji-wapp-sub-btn {
+    padding: 12px 20px;
+    background-color: #128C7E;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    flex: 1 1 calc(50% - 15px);
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dji-wapp-sub-btn:hover {
+    background-color: #0d6e63;
+    transform: scale(1.03);
+}
+
+/* **************Logoutbutton2**************************Logoutbutton2***************************Logoutbutton2************************************************************Logoutbutton2*******************************Logoutbutton2**************************
+/* Styling for logoutbutton2 */
+
+#logoutbutton2 {
+    position: relative;
+    background: #222;
+    color: #fff;
+    border: 2px solid #ff00ff;
+    font-size: 16px;
+    padding: 14px 28px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 10px;
+    cursor: pointer;
+    outline: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5), 0 0 30px rgba(255, 0, 255, 0.6);
+    transition: all 0.3s ease-in-out;
+    background-color: #111;
+    user-select: none;
+    z-index: 1;
+}
+
+#logoutbutton2:before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 300%;
+    height: 300%;
+    background: rgba(255, 0, 255, 0.15);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    animation: glowing 1.5s infinite;
+    z-index: -1;
+}
+
+#logoutbutton2:hover {
+    background-color: #222;
+    color: #ff00ff;
+    box-shadow: 0 0 30px rgba(255, 0, 255, 0.7), 0 0 40px rgba(0, 0, 0, 0.6);
+    transform: scale(1.05);
+}
+
+#logoutbutton2:active {
+    transform: scale(1);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.6), 0 0 30px rgba(255, 0, 255, 1);
+}
+
+@keyframes glowing {
+    0% {
+        width: 200%;
+        height: 200%;
+        opacity: 0.3;
+    }
+
+    50% {
+        width: 220%;
+        height: 220%;
+        opacity: 0.6;
+    }
+
+    100% {
+        width: 200%;
+        height: 200%;
+        opacity: 0.3;
+    }
+}
